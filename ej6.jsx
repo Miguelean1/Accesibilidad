@@ -44,4 +44,63 @@ Explicación
 
 
 */
+import { useState } from 'react';
+
+function Tabs({ tabs }) {
+  const [activeTab, setActiveTab] = useState(0);
+  
+  const handleKeyDown = (e, index) => {
+    let newIndex = index;
+    
+    switch(e.key) {
+      case 'ArrowRight':
+        newIndex = index < tabs.length - 1 ? index + 1 : 0;
+        break;
+      case 'ArrowLeft':
+        newIndex = index > 0 ? index - 1 : tabs.length - 1;
+        break;
+      default:
+        return;
+    }
+    
+    e.preventDefault();
+    setActiveTab(newIndex);
+    document.getElementById(`tab-${newIndex}`)?.focus();
+  };
+  
+  return (
+    <div>
+      <div role="tablist" aria-label="tab list">
+        {tabs.map((tab, i) => (
+          <button
+            key={tab.id}
+            id={`tab-${i}`}
+            role="tab"
+            aria-selected={i === activeTab}
+            aria-controls={`panel-${i}`}
+            tabIndex={i === activeTab ? 0 : -1}
+            onClick={() => setActiveTab(i)}
+            onKeyDown={e => handleKeyDown(e, i)}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </div>
+      
+      {tabs.map((tab, i) => (
+        <div
+          key={tab.id}
+          id={`panel-${i}`}
+          role="tabpanel"
+          aria-labelledby={`tab-${i}`}
+          hidden={i !== activeTab}
+        >
+          {tab.content}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export default Tabs;
     

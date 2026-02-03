@@ -1,0 +1,45 @@
+<!--
+Simula un error de conexión que debe anunciarse inmediatamente.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4</title>
+</head>
+<body>
+  <button id="simulateError">Simular error de conexión</button>
+  
+  <div id="errorContainer"></div>
+  
+  <script>
+    document.getElementById('simulateError').addEventListener('click', () => {
+      const error = document.createElement('p');
+      error.style.color = 'red';
+      error.textContent = '❌ Error: No se pudo conectar al servidor';
+      document.getElementById('errorContainer').appendChild(error);
+    });
+  </script>
+</body>
+</html>
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4</title>
+</head>
+<body>
+  <button id="simulateError" >Simular error de conexión</button>
+  
+  <div id="errorContainer" aria-live="assertive" role="alert"></div>
+  
+  <script>
+    document.getElementById('simulateError').addEventListener('click', () => {
+      const error = document.createElement('p');
+      error.style.color = 'red';
+      error.textContent = '❌ Error: No se pudo conectar al servidor';
+      document.getElementById('errorContainer').appendChild(error);
+    });
+  </script>
+</body>
+</html>

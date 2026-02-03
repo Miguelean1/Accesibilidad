@@ -1,0 +1,53 @@
+<!--
+Crea un formulario donde al enviar se muestre un mensaje de éxito que sea anunciado por lectores de pantalla.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 3</title>
+</head>
+<body>
+  <form id="myForm">
+    <label for="name">Nombre:</label>
+    <input id="name" type="text" required>
+    <button type="submit">Enviar</button>
+  </form>
+  
+  <div id="message" style="display: none; color: green; margin-top: 10px;">
+    Formulario enviado correctamente
+  </div>
+  
+  <script>
+    document.getElementById('myForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('message').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 3</title>
+</head>
+<body>
+  <form id="myForm">
+    <label for="name">Nombre:</label>
+    <input id="name" type="text" required>
+    <button type="submit">Enviar</button>
+  </form>
+  
+  <div id="message" style="display: none; color: green; margin-top: 10px;" aria-live="polite" role="status">
+    Formulario enviado correctamente
+  </div>
+  
+  <script>
+    document.getElementById('myForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('message').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

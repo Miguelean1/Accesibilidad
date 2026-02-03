@@ -1,0 +1,42 @@
+<!--
+Corrige todos los errores de accesibilidad en esta página y luego pruébala con WAVE, axe DevTools y Lighthouse.
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Galería de Productos</title>
+  <style>
+    body { font-family: Arial; }
+    .product { margin: 20px; padding: 10px; border: 1px solid #ddd; }
+    .btn { background: #28a745; color: #fff; padding: 8px 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div style="font-size: 24px; font-weight: bold;">Galería de Productos</div>
+  
+  <div class="product">
+    <img src="product1.jpg">
+    <h3 style="color: #ccc; background: #eee;">Producto 1</h3>
+    <p>Descripción del producto</p>
+    <div class="btn" onclick="addToCart()">Añadir al carrito</div>
+  </div>
+  
+  <div class="product">
+    <img src="product2.jpg" alt="">
+    <div style="font-size: 18px;">Producto 2</div>
+    <p>Descripción del producto</p>
+    <a href="#" style="color: #999;">Ver detalles</a>
+  </div>
+  
+  <form>
+    <input type="text" placeholder="Tu email">
+    <input type="submit" value="Suscribirse">
+  </form>
+  
+  <script>
+    function addToCart() {
+      alert('Añadido al carrito');
+    }
+  </script>
+</body>
+</html>
+-->

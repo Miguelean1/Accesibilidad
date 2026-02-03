@@ -1,0 +1,35 @@
+<!--
+Un botón solo muestra un icono (emoji o SVG) sin texto. Hazlo accesible para lectores de pantalla.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <button>🔍</button>
+  <button>❌</button>
+  <button>
+    <svg width="20" height="20" viewBox="0 0 20 20">
+      <path d="M10 0L12.5 7.5H20L14 12L16.5 20L10 15L3.5 20L6 12L0 7.5H7.5L10 0Z"/>
+    </svg>
+  </button>
+</body>
+</html>
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <button aria-label="search">🔍</button>
+  <button aria-label="close">❌</button>
+  <button aria-label="favourite">
+    <svg width="20" height="20" viewBox="0 0 20 20">
+      <path d="M10 0L12.5 7.5H20L14 12L16.5 20L10 15L3.5 20L6 12L0 7.5H7.5L10 0Z"/>
+    </svg>
+  </button>
+</body>
+</html>
